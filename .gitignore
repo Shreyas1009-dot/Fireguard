@@ -1,0 +1,47 @@
+# FIREGUARD AI — .gitignore
+
+# Environment & Secrets
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Database & Raw Datasets
+data/*.db
+data/evidence_uploads/
+data/d_fire/
+
+# Models (large/duplicate training artifacts; canonical yolo26n_dfire_best.pt is kept)
+*.keras
+yolo26n.pt
+ml/models/best/
+ml/models/yolo26n_dfire/
+ml/models/yolo26n_1epoch_local_best.pt
+ml/models/yolo26n_dfire_kaggle50.pt
+ml/models/yolo26n_kaggle50_fixed.pt
+
+# Scratch, Logs & Temporary Previews
+scratch/
+*.log
+presentation/slide_*.png
+
+# Node
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

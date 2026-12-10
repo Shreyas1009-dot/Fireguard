@@ -1,0 +1,51 @@
+{
+  "model_name": "MobileNetV2 Transfer Learning",
+  "dataset": "Wildfire Dataset (test split)",
+  "total_test_samples": 410,
+  "accuracy": 0.9048780487804878,
+  "class_mapping": {
+    "fire": 0,
+    "nofire": 1
+  },
+  "by_class": {
+    "fire": {
+      "precision": 0.9285714285714286,
+      "recall": 0.8176100628930818,
+      "f1_score": 0.8695652173913043,
+      "support": 159
+    },
+    "nofire": {
+      "precision": 0.8925925925925926,
+      "recall": 0.9601593625498008,
+      "f1_score": 0.9251439539347409,
+      "support": 251
+    }
+  },
+  "macro_avg": {
+    "precision": 0.9105820105820106,
+    "recall": 0.8888847127214413,
+    "f1_score": 0.8973545856630226
+  },
+  "confusion_matrix": {
+    "matrix": [
+      [
+        130,
+        29
+      ],
+      [
+        10,
+        241
+      ]
+    ],
+    "labels": [
+      "fire (0)",
+      "nofire (1)"
+    ],
+    "tn_fp_fn_tp": {
+      "true_fire (0,0)": 130,
+      "false_nofire (0,1)": 29,
+      "false_fire (1,0)": 10,
+      "true_nofire (1,1)": 241
+    }
+  }
+}

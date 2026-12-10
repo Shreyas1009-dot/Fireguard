@@ -1,0 +1,29 @@
+{
+  "model_path": "C:\\projects\\fireguard\\ml\\models\\yolo26n_dfire_best.pt",
+  "split_evaluated": "val",
+  "model_size_mb": 5.09,
+  "approx_inference_ms_per_image": 113.73,
+  "hardware_eval": "CPU",
+  "overall_metrics": {
+    "precision": 0.1446,
+    "recall": 0.1711,
+    "mAP50": 0.081,
+    "mAP50_95": 0.0263
+  },
+  "class_metrics": {
+    "fire": {
+      "precision": 0.1078,
+      "recall": 0.1243,
+      "f1_score": 0.1155,
+      "AP50": 0.0491,
+      "AP50_95": 0.0147
+    },
+    "smoke": {
+      "precision": 0.1814,
+      "recall": 0.2179,
+      "f1_score": 0.198,
+      "AP50": 0.113,
+      "AP50_95": 0.0378
+    }
+  }
+}

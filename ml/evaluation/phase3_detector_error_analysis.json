@@ -1,0 +1,29 @@
+{
+  "samples_analyzed": 200,
+  "error_counts": {
+    "missed_fire_images": 0,
+    "false_fire_images": 18,
+    "missed_smoke_images": 0,
+    "false_smoke_images": 8,
+    "small_object_missed_images": 0
+  },
+  "error_samples": {
+    "missed_fire": [],
+    "false_fire": [
+      "AoF06730.jpg",
+      "AoF06732.jpg",
+      "AoF06733.jpg",
+      "AoF06747.jpg",
+      "AoF06748.jpg"
+    ],
+    "missed_smoke": [],
+    "false_smoke": [
+      "AoF06751.jpg",
+      "AoF06752.jpg",
+      "AoF06772.jpg",
+      "AoF06830.jpg",
+      "AoF06831.jpg"
+    ],
+    "small_object_misses": []
+  }
+}

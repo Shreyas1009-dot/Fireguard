@@ -1,0 +1,588 @@
+{
+  "total_test_images": 410,
+  "baseline": {
+    "false_negatives_count": 29,
+    "false_positives_count": 47,
+    "false_negatives": [
+      {
+        "filename": "fire\\19196558588_267f24b847_o.jpg",
+        "baseline_sigmoid": 0.7886760234832764
+      },
+      {
+        "filename": "fire\\27389369514_cd30397ac2_o.jpg",
+        "baseline_sigmoid": 0.6869878768920898
+      },
+      {
+        "filename": "fire\\27968020506_5f1a59f2a5_o.jpg",
+        "baseline_sigmoid": 0.7417488694190979
+      },
+      {
+        "filename": "fire\\28839451467_99ba52a28b_o.jpg",
+        "baseline_sigmoid": 0.5702246427536011
+      },
+      {
+        "filename": "fire\\32923774463_8a894851d1_o.jpg",
+        "baseline_sigmoid": 0.5245703458786011
+      },
+      {
+        "filename": "fire\\33116128054_0169df2131_o.jpg",
+        "baseline_sigmoid": 0.5056300163269043
+      },
+      {
+        "filename": "fire\\33352231150_03c54e5e9b_o.jpg",
+        "baseline_sigmoid": 0.6224958896636963
+      },
+      {
+        "filename": "fire\\35410492380_c881508ce7_o.jpg",
+        "baseline_sigmoid": 0.5139503479003906
+      },
+      {
+        "filename": "fire\\35531872313_eb8772df72_o.jpg",
+        "baseline_sigmoid": 0.7418625354766846
+      },
+      {
+        "filename": "fire\\36171934502_d220ec0b90_o.jpg",
+        "baseline_sigmoid": 0.6339882612228394
+      },
+      {
+        "filename": "fire\\37325108026_bb99689e1f_o.jpg",
+        "baseline_sigmoid": 0.5172131061553955
+      },
+      {
+        "filename": "fire\\48250059981_62acdb5742_o.jpg",
+        "baseline_sigmoid": 0.5049006938934326
+      },
+      {
+        "filename": "fire\\50238074027_f2473f2d8a_o.jpg",
+        "baseline_sigmoid": 0.5860898494720459
+      },
+      {
+        "filename": "fire\\50321123752_d1ae13455a_o.jpg",
+        "baseline_sigmoid": 0.5599144697189331
+      },
+      {
+        "filename": "fire\\50331586642_e1f77b7c27_o.jpg",
+        "baseline_sigmoid": 0.679572582244873
+      },
+      {
+        "filename": "fire\\50575966873_8cef16dcc6_o.jpg",
+        "baseline_sigmoid": 0.647472083568573
+      },
+      {
+        "filename": "fire\\50622843556_679c9aec75_o.jpg",
+        "baseline_sigmoid": 0.5091135501861572
+      },
+      {
+        "filename": "fire\\51339519791_6c87189d8b_o.jpg",
+        "baseline_sigmoid": 0.5681434273719788
+      },
+      {
+        "filename": "fire\\51839424127_49f8e61656_o.jpg",
+        "baseline_sigmoid": 0.8233932852745056
+      },
+      {
+        "filename": "fire\\51840740529_300582b71b_o.jpg",
+        "baseline_sigmoid": 0.5083357095718384
+      },
+      {
+        "filename": "fire\\52391937615_5103401805_o.jpg",
+        "baseline_sigmoid": 0.5174669027328491
+      },
+      {
+        "filename": "fire\\52530147676_f293f65c1d_o.jpg",
+        "baseline_sigmoid": 0.68642258644104
+      },
+      {
+        "filename": "fire\\52530238331_60e6ced567_o.jpg",
+        "baseline_sigmoid": 0.6918492913246155
+      },
+      {
+        "filename": "fire\\52561565423_bbc7b2daf8_o.jpg",
+        "baseline_sigmoid": 0.7613500356674194
+      },
+      {
+        "filename": "fire\\52871185823_2561dcb25a_o.jpg",
+        "baseline_sigmoid": 0.6224873661994934
+      },
+      {
+        "filename": "fire\\52925330921_787d02fcd0_o.jpg",
+        "baseline_sigmoid": 0.6408472061157227
+      },
+      {
+        "filename": "fire\\9573557452_dfb9664b2f_o.jpg",
+        "baseline_sigmoid": 0.6093661785125732
+      },
+      {
+        "filename": "fire\\9598063779_5a497ff60e_o.jpg",
+        "baseline_sigmoid": 0.758757472038269
+      },
+      {
+        "filename": "fire\\matt-palmer-kbTp7dBzHyY-unsplash.jpg",
+        "baseline_sigmoid": 0.7436413168907166
+      }
+    ],
+    "false_positives": [
+      {
+        "filename": "nofire\\24498907094_491ca433dd_o.jpg",
+        "baseline_sigmoid": 0.20297129452228546
+      },
+      {
+        "filename": "nofire\\33696343816_811bd98925_o.jpg",
+        "baseline_sigmoid": 0.3232225477695465
+      },
+      {
+        "filename": "nofire\\35581707273_fed23248e8_o.jpg",
+        "baseline_sigmoid": 0.15082749724388123
+      },
+      {
+        "filename": "nofire\\36644001004_f3e3a56edc_o.jpg",
+        "baseline_sigmoid": 0.4878234267234802
+      },
+      {
+        "filename": "nofire\\42376136734_b4524237bf_o.jpg",
+        "baseline_sigmoid": 0.33027562499046326
+      },
+      {
+        "filename": "nofire\\43078090081_07d1f9ec0f_o.jpg",
+        "baseline_sigmoid": 0.2332683503627777
+      },
+      {
+        "filename": "nofire\\45636031272_8408d32834_o.jpg",
+        "baseline_sigmoid": 0.45137274265289307
+      },
+      {
+        "filename": "nofire\\50380847112_db217aea45_o.jpg",
+        "baseline_sigmoid": 0.46478959918022156
+      },
+      {
+        "filename": "nofire\\51099217941_143488e656_o.jpg",
+        "baseline_sigmoid": 0.18965789675712585
+      },
+      {
+        "filename": "nofire\\52358616216_ec885ff145_o.jpg",
+        "baseline_sigmoid": 0.2415475696325302
+      },
+      {
+        "filename": "nofire\\52359041065_1566fd6ec1_o.jpg",
+        "baseline_sigmoid": 0.49731743335723877
+      },
+      {
+        "filename": "nofire\\52452040025_916ddf3f9d_o.jpg",
+        "baseline_sigmoid": 0.19811487197875977
+      },
+      {
+        "filename": "nofire\\ales-krivec-VfMgiZscSXE-unsplash.jpg",
+        "baseline_sigmoid": 0.3635524809360504
+      },
+      {
+        "filename": "nofire\\cathal-mac-an-bheatha-6OrHxKx_tMc-unsplash.jpg",
+        "baseline_sigmoid": 0.49996981024742126
+      },
+      {
+        "filename": "nofire\\clay-banks-yBAgX-oGSeo-unsplash.jpg",
+        "baseline_sigmoid": 0.21995759010314941
+      },
+      {
+        "filename": "nofire\\corey-agopian-XGOzlCNeP1I-unsplash.jpg",
+        "baseline_sigmoid": 0.33136504888534546
+      },
+      {
+        "filename": "nofire\\dan-rogers-G807nWEuFIo-unsplash.jpg",
+        "baseline_sigmoid": 0.383690744638443
+      },
+      {
+        "filename": "nofire\\dave-hoefler-U-Dhokv9iXk-unsplash.jpg",
+        "baseline_sigmoid": 0.48524200916290283
+      },
+      {
+        "filename": "nofire\\dave-hoefler-swH_IVJGLDA-unsplash.jpg",
+        "baseline_sigmoid": 0.44296807050704956
+      },
+      {
+        "filename": "nofire\\eberhard-grossgasteiger--n-2Xhr3dOA-unsplash.jpg",
+        "baseline_sigmoid": 0.33062535524368286
+      },
+      {
+        "filename": "nofire\\eberhard-grossgasteiger-HU_Ahk35FK8-unsplash.jpg",
+        "baseline_sigmoid": 0.32626599073410034
+      },
+      {
+        "filename": "nofire\\eberhard-grossgasteiger-wzuySoHrtX0-unsplash.jpg",
+        "baseline_sigmoid": 0.4757879078388214
+      },
+      {
+        "filename": "nofire\\enrico-naletto-W0yZbLyshzc-unsplash.jpg",
+        "baseline_sigmoid": 0.3021940588951111
+      },
+      {
+        "filename": "nofire\\federico-bottos-JUFuI-kBtas-unsplash.jpg",
+        "baseline_sigmoid": 0.4400263726711273
+      },
+      {
+        "filename": "nofire\\hans-isaacson-Ke1haOmqjdM-unsplash.jpg",
+        "baseline_sigmoid": 0.3086562156677246
+      },
+      {
+        "filename": "nofire\\jean-wimmerlin-Dmsiauit2z0-unsplash.jpg",
+        "baseline_sigmoid": 0.3310662508010864
+      },
+      {
+        "filename": "nofire\\jeremy-bishop-1GJnLJjQ9sg-unsplash.jpg",
+        "baseline_sigmoid": 0.3039531707763672
+      },
+      {
+        "filename": "nofire\\john-vowles-lYbT6HBkimk-unsplash.jpg",
+        "baseline_sigmoid": 0.4559398293495178
+      },
+      {
+        "filename": "nofire\\kym-mackinnon-mT8BWsYyeU0-unsplash.jpg",
+        "baseline_sigmoid": 0.178028866648674
+      },
+      {
+        "filename": "nofire\\kym-mackinnon-zzlvHbtI1F8-unsplash.jpg",
+        "baseline_sigmoid": 0.28000497817993164
+      },
+      {
+        "filename": "nofire\\marek-piwnicki-DCGABYDIdT0-unsplash.jpg",
+        "baseline_sigmoid": 0.4134023189544678
+      },
+      {
+        "filename": "nofire\\marek-piwnicki-H7oXHL19SlU-unsplash.jpg",
+        "baseline_sigmoid": 0.38118988275527954
+      },
+      {
+        "filename": "nofire\\marek-piwnicki-U22rbeq3m5E-unsplash.jpg",
+        "baseline_sigmoid": 0.24159175157546997
+      },
+      {
+        "filename": "nofire\\marek-piwnicki-bxsFTaNFFRY-unsplash.jpg",
+        "baseline_sigmoid": 0.49100324511528015
+      },
+      {
+        "filename": "nofire\\mark-basarab-okYSDKshIes-unsplash.jpg",
+        "baseline_sigmoid": 0.3281221091747284
+      },
+      {
+        "filename": "nofire\\mark-boss-KG8N1Rqf02w-unsplash.jpg",
+        "baseline_sigmoid": 0.40045180916786194
+      },
+      {
+        "filename": "nofire\\nathan-queloz-1e_HHIbqk7s-unsplash.jpg",
+        "baseline_sigmoid": 0.3979177474975586
+      },
+      {
+        "filename": "nofire\\nathan-queloz-gce72ixcGyU-unsplash.jpg",
+        "baseline_sigmoid": 0.36759689450263977
+      },
+      {
+        "filename": "nofire\\neven-krcmarek-50HS3AzJsvQ-unsplash.jpg",
+        "baseline_sigmoid": 0.4748298227787018
+      },
+      {
+        "filename": "nofire\\neven-krcmarek-ZM7PgZ1zU2k-unsplash.jpg",
+        "baseline_sigmoid": 0.41042250394821167
+      },
+      {
+        "filename": "nofire\\nikola-knezevic-lPzO6ZGRGYI-unsplash.jpg",
+        "baseline_sigmoid": 0.47023043036460876
+      },
+      {
+        "filename": "nofire\\sander-lenaerts-X4yQIgcSYcQ-unsplash.jpg",
+        "baseline_sigmoid": 0.48015791177749634
+      },
+      {
+        "filename": "nofire\\tobias-reich-SfhLrF4yxXI-unsplash.jpg",
+        "baseline_sigmoid": 0.44680604338645935
+      },
+      {
+        "filename": "nofire\\toby-elliott-zeuK1e-c0wI-unsplash.jpg",
+        "baseline_sigmoid": 0.4710872769355774
+      },
+      {
+        "filename": "nofire\\troy-williams-7M6ZmfnKI6g-unsplash.jpg",
+        "baseline_sigmoid": 0.3721213638782501
+      },
+      {
+        "filename": "nofire\\zetong-li-79sabz_JrXg-unsplash.jpg",
+        "baseline_sigmoid": 0.36641448736190796
+      },
+      {
+        "filename": "nofire\\zetong-li-UVv2vL3ih7o-unsplash.jpg",
+        "baseline_sigmoid": 0.3337705433368683
+      }
+    ]
+  },
+  "transfer": {
+    "false_negatives_count": 29,
+    "false_positives_count": 10,
+    "false_negatives": [
+      {
+        "filename": "fire\\28431976467_0ff1af4b17_o.jpg",
+        "transfer_sigmoid": 0.7748047113418579
+      },
+      {
+        "filename": "fire\\29071683967_b1ed99cb89_o.jpg",
+        "transfer_sigmoid": 0.5989381074905396
+      },
+      {
+        "filename": "fire\\33100052071_1903ff386b_o.jpg",
+        "transfer_sigmoid": 0.6441318988800049
+      },
+      {
+        "filename": "fire\\33352231150_03c54e5e9b_o.jpg",
+        "transfer_sigmoid": 0.7736977934837341
+      },
+      {
+        "filename": "fire\\35410741240_4dde737981_o.jpg",
+        "transfer_sigmoid": 0.786385178565979
+      },
+      {
+        "filename": "fire\\37342469502_36f0ec280c_o.jpg",
+        "transfer_sigmoid": 0.685881495475769
+      },
+      {
+        "filename": "fire\\42286648270_e517db94be_o.jpg",
+        "transfer_sigmoid": 0.7466639280319214
+      },
+      {
+        "filename": "fire\\43145068490_8263ca98d9_o.jpg",
+        "transfer_sigmoid": 0.6460385322570801
+      },
+      {
+        "filename": "fire\\50229336772_7f5719786b_o.jpg",
+        "transfer_sigmoid": 0.5090212821960449
+      },
+      {
+        "filename": "fire\\50237377031_208e2379f2_o.jpg",
+        "transfer_sigmoid": 0.7435668706893921
+      },
+      {
+        "filename": "fire\\50245620368_2f03cf7055_o.jpg",
+        "transfer_sigmoid": 0.7644292116165161
+      },
+      {
+        "filename": "fire\\50321123752_d1ae13455a_o.jpg",
+        "transfer_sigmoid": 0.5366830825805664
+      },
+      {
+        "filename": "fire\\50321143652_b8f0cefa95_o.jpg",
+        "transfer_sigmoid": 0.570101797580719
+      },
+      {
+        "filename": "fire\\50323624771_c50229c6f9_o.jpg",
+        "transfer_sigmoid": 0.5401817560195923
+      },
+      {
+        "filename": "fire\\50380846762_05de20fe60_o.jpg",
+        "transfer_sigmoid": 0.5556697845458984
+      },
+      {
+        "filename": "fire\\50408559278_10f041ed61_o.jpg",
+        "transfer_sigmoid": 0.7030655145645142
+      },
+      {
+        "filename": "fire\\50622019883_c988dcf6ba_o.jpg",
+        "transfer_sigmoid": 0.6806707978248596
+      },
+      {
+        "filename": "fire\\51840740744_6b8646f329_o.jpg",
+        "transfer_sigmoid": 0.7101143598556519
+      },
+      {
+        "filename": "fire\\51841108815_6d296388af_o.jpg",
+        "transfer_sigmoid": 0.8898938894271851
+      },
+      {
+        "filename": "fire\\52036933602_3e5592af75_o.jpg",
+        "transfer_sigmoid": 0.7078689336776733
+      },
+      {
+        "filename": "fire\\52178171048_d3745e41da_o.jpg",
+        "transfer_sigmoid": 0.5031722187995911
+      },
+      {
+        "filename": "fire\\52391937615_5103401805_o.jpg",
+        "transfer_sigmoid": 0.6604835391044617
+      },
+      {
+        "filename": "fire\\52561565423_bbc7b2daf8_o.jpg",
+        "transfer_sigmoid": 0.963432252407074
+      },
+      {
+        "filename": "fire\\52871185823_2561dcb25a_o.jpg",
+        "transfer_sigmoid": 0.5369912981987
+      },
+      {
+        "filename": "fire\\52925330921_787d02fcd0_o.jpg",
+        "transfer_sigmoid": 0.7372688055038452
+      },
+      {
+        "filename": "fire\\8469662828_371dbcb70d_o.jpg",
+        "transfer_sigmoid": 0.5230545401573181
+      },
+      {
+        "filename": "fire\\malachi-brooks-lhZ61YqYhnA-unsplash.jpg",
+        "transfer_sigmoid": 0.6378498077392578
+      },
+      {
+        "filename": "fire\\matt-palmer-qmFU0516eAk-unsplash.jpg",
+        "transfer_sigmoid": 0.5090590119361877
+      },
+      {
+        "filename": "fire\\norman-meyer-tai1cTT5eX0-unsplash.jpg",
+        "transfer_sigmoid": 0.7106742858886719
+      }
+    ],
+    "false_positives": [
+      {
+        "filename": "nofire\\24498907094_491ca433dd_o.jpg",
+        "transfer_sigmoid": 0.28592365980148315
+      },
+      {
+        "filename": "nofire\\52358616216_ec885ff145_o.jpg",
+        "transfer_sigmoid": 0.2780570387840271
+      },
+      {
+        "filename": "nofire\\artem-sapegin-8c6eS43iq1o-unsplash.jpg",
+        "transfer_sigmoid": 0.17979080975055695
+      },
+      {
+        "filename": "nofire\\daniel-mirlea-sS7GkbDdpMY-unsplash.jpg",
+        "transfer_sigmoid": 0.38368239998817444
+      },
+      {
+        "filename": "nofire\\daniil-silantev-VggwSJxYlAw-unsplash.jpg",
+        "transfer_sigmoid": 0.4495680332183838
+      },
+      {
+        "filename": "nofire\\hans-isaacson-Ke1haOmqjdM-unsplash.jpg",
+        "transfer_sigmoid": 0.2246721237897873
+      },
+      {
+        "filename": "nofire\\kym-mackinnon-ZaannBOrvY8-unsplash.jpg",
+        "transfer_sigmoid": 0.4546986520290375
+      },
+      {
+        "filename": "nofire\\mark-basarab-okYSDKshIes-unsplash.jpg",
+        "transfer_sigmoid": 0.16999304294586182
+      },
+      {
+        "filename": "nofire\\nathan-queloz-1e_HHIbqk7s-unsplash.jpg",
+        "transfer_sigmoid": 0.1662585735321045
+      },
+      {
+        "filename": "nofire\\nathan-queloz-gce72ixcGyU-unsplash.jpg",
+        "transfer_sigmoid": 0.09510228037834167
+      }
+    ]
+  },
+  "comparative_analysis": {
+    "resolved_false_negatives_count": 23,
+    "new_false_negatives_count": 23,
+    "common_false_negatives_count": 6,
+    "resolved_false_negatives_samples": [
+      {
+        "filename": "fire\\19196558588_267f24b847_o.jpg",
+        "baseline_prob_fire": 0.21132397651672363,
+        "transfer_prob_fire": 0.6845130026340485
+      },
+      {
+        "filename": "fire\\27389369514_cd30397ac2_o.jpg",
+        "baseline_prob_fire": 0.31301212310791016,
+        "transfer_prob_fire": 0.673774391412735
+      },
+      {
+        "filename": "fire\\27968020506_5f1a59f2a5_o.jpg",
+        "baseline_prob_fire": 0.2582511305809021,
+        "transfer_prob_fire": 0.9863510178402066
+      },
+      {
+        "filename": "fire\\28839451467_99ba52a28b_o.jpg",
+        "baseline_prob_fire": 0.4297753572463989,
+        "transfer_prob_fire": 0.9545950405299664
+      },
+      {
+        "filename": "fire\\32923774463_8a894851d1_o.jpg",
+        "baseline_prob_fire": 0.4754296541213989,
+        "transfer_prob_fire": 0.8852856904268265
+      },
+      {
+        "filename": "fire\\33116128054_0169df2131_o.jpg",
+        "baseline_prob_fire": 0.4943699836730957,
+        "transfer_prob_fire": 0.9144246503710747
+      },
+      {
+        "filename": "fire\\35410492380_c881508ce7_o.jpg",
+        "baseline_prob_fire": 0.4860496520996094,
+        "transfer_prob_fire": 0.9327901154756546
+      },
+      {
+        "filename": "fire\\35531872313_eb8772df72_o.jpg",
+        "baseline_prob_fire": 0.25813746452331543,
+        "transfer_prob_fire": 0.5833136141300201
+      },
+      {
+        "filename": "fire\\36171934502_d220ec0b90_o.jpg",
+        "baseline_prob_fire": 0.36601173877716064,
+        "transfer_prob_fire": 0.8757980838418007
+      },
+      {
+        "filename": "fire\\37325108026_bb99689e1f_o.jpg",
+        "baseline_prob_fire": 0.4827868938446045,
+        "transfer_prob_fire": 0.996818601153791
+      }
+    ],
+    "new_false_negatives_samples": [
+      {
+        "filename": "fire\\28431976467_0ff1af4b17_o.jpg",
+        "baseline_prob_fire": 0.7452432811260223,
+        "transfer_prob_fire": 0.2251952886581421
+      },
+      {
+        "filename": "fire\\29071683967_b1ed99cb89_o.jpg",
+        "baseline_prob_fire": 0.953030239790678,
+        "transfer_prob_fire": 0.40106189250946045
+      },
+      {
+        "filename": "fire\\33100052071_1903ff386b_o.jpg",
+        "baseline_prob_fire": 0.7917987406253815,
+        "transfer_prob_fire": 0.3558681011199951
+      },
+      {
+        "filename": "fire\\35410741240_4dde737981_o.jpg",
+        "baseline_prob_fire": 0.685622900724411,
+        "transfer_prob_fire": 0.213614821434021
+      },
+      {
+        "filename": "fire\\37342469502_36f0ec280c_o.jpg",
+        "baseline_prob_fire": 0.6948418021202087,
+        "transfer_prob_fire": 0.31411850452423096
+      },
+      {
+        "filename": "fire\\42286648270_e517db94be_o.jpg",
+        "baseline_prob_fire": 0.6411330103874207,
+        "transfer_prob_fire": 0.2533360719680786
+      },
+      {
+        "filename": "fire\\43145068490_8263ca98d9_o.jpg",
+        "baseline_prob_fire": 0.687547504901886,
+        "transfer_prob_fire": 0.3539614677429199
+      },
+      {
+        "filename": "fire\\50229336772_7f5719786b_o.jpg",
+        "baseline_prob_fire": 0.7596237808465958,
+        "transfer_prob_fire": 0.4909787178039551
+      },
+      {
+        "filename": "fire\\50237377031_208e2379f2_o.jpg",
+        "baseline_prob_fire": 0.5374602377414703,
+        "transfer_prob_fire": 0.2564331293106079
+      },
+      {
+        "filename": "fire\\50245620368_2f03cf7055_o.jpg",
+        "baseline_prob_fire": 0.746301144361496,
+        "transfer_prob_fire": 0.2355707883834839
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "checkpoint": "yolo26n_dfire_best.pt",
+  "sha256": "438da95faf44ea1ef02213bcb30a0584b6019b35a8f6bea651e2e012e4aed71c",
+  "epochs_trained": 50,
+  "imgsz_train": 640,
+  "imgsz_eval": 640,
+  "dataset": "D-Fire",
+  "split": "test",
+  "n_images": 4306,
+  "conf_threshold": 0.001,
+  "iou_threshold": 0.6,
+  "overall": {
+    "precision": 0.7506184037511473,
+    "recall": 0.6835922946394393,
+    "mAP50": 0.7444311577004687,
+    "mAP50_95": 0.4259837981150311
+  },
+  "per_class": {
+    "fire": {
+      "AP50": 0.81257,
+      "AP50_95": 0.50161
+    },
+    "smoke": {
+      "AP50": 0.67629,
+      "AP50_95": 0.35036
+    }
+  },
+  "kaggle_reference": {
+    "epochs": 50,
+    "mAP50": 0.74718,
+    "mAP50_95": 0.43813,
+    "precision": 0.76885,
+    "recall": 0.66633
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "dataset_directory": "C:\\projects\\fireguard\\data\\d_fire\\D-Fire",
+  "dataset_exists": true,
+  "quality_decision": "SUITABLE",
+  "decision_rationale": "Dataset structure valid with 21527 images and 26531 valid annotations across splits.",
+  "totals": {
+    "images": 21527,
+    "labels": 21527,
+    "valid_bounding_boxes": 26531,
+    "fire_images": 10517,
+    "smoke_images": 5822,
+    "both_fire_and_smoke_images": 4653,
+    "negative_images": 9841
+  },
+  "class_distribution": {
+    "fire": 11846,
+    "smoke": 14685
+  },
+  "unknown_classes": {},
+  "splits": {
+    "train": {
+      "images_count": 17221,
+      "labels_count": 17221,
+      "valid_boxes_count": 21350,
+      "fire_images": 8444,
+      "smoke_images": 4707,
+      "both_images": 3763,
+      "negative_images": 7833
+    },
+    "val": {
+      "images_count": 0,
+      "labels_count": 0,
+      "valid_boxes_count": 0,
+      "fire_images": 0,
+      "smoke_images": 0,
+      "both_images": 0,
+      "negative_images": 0
+    },
+    "test": {
+      "images_count": 4306,
+      "labels_count": 4306,
+      "valid_boxes_count": 5181,
+      "fire_images": 2073,
+      "smoke_images": 1115,
+      "both_images": 890,
+      "negative_images": 2008
+    }
+  },
+  "annotation_validation": {
+    "valid_boxes": 26531,
+    "malformed_lines": 0,
+    "out_of_bounds_coords": 0,
+    "invalid_dimensions": 26,
+    "missing_annotation_files": 0
+  },
+  "box_size_distribution": {
+    "small (<5%)": 17233,
+    "medium (5-25%)": 4723,
+    "large (>25%)": 4575
+  },
+  "cross_split_duplicates_count": 0,
+  "duplicates_sample": [],
+  "sample_resolutions": [
+    "1086x610",
+    "1103x598",
+    "1087x604",
+    "1024x576",
+    "1280x720"
+  ]
+}

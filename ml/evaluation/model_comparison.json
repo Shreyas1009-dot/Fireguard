@@ -1,0 +1,48 @@
+{
+  "evaluation_dataset": "Wildfire Dataset (official test split, 410 images)",
+  "decision": "TRANSFER MODEL SELECTED",
+  "decision_rationale": "Transfer learning model achieved superior Fire F1-score (0.8696 vs 0.7738) and Accuracy (90.49% vs 81.46%).",
+  "baseline_cnn": {
+    "accuracy": 0.8146341463414634,
+    "fire_precision": 0.7344632768361582,
+    "fire_recall": 0.8176100628930818,
+    "fire_f1": 0.7738095238095238,
+    "nofire_precision": 0.8755364806866953,
+    "nofire_recall": 0.8127490039840638,
+    "nofire_f1": 0.8429752066115702,
+    "macro_f1": 0.808392365210547,
+    "false_negatives": 29,
+    "false_positives": 47
+  },
+  "transfer_mobilenetv2": {
+    "accuracy": 0.9048780487804878,
+    "fire_precision": 0.9285714285714286,
+    "fire_recall": 0.8176100628930818,
+    "fire_f1": 0.8695652173913043,
+    "nofire_precision": 0.8925925925925926,
+    "nofire_recall": 0.9601593625498008,
+    "nofire_f1": 0.9251439539347409,
+    "macro_f1": 0.8973545856630226,
+    "false_negatives": 29,
+    "false_positives": 10
+  },
+  "metric_differences": {
+    "accuracy_diff": 0.09024390243902447,
+    "fire_precision_diff": 0.1941081517352704,
+    "fire_recall_diff": 0.0,
+    "fire_f1_diff": 0.09575569358178049,
+    "nofire_precision_diff": 0.017056111905897287,
+    "nofire_recall_diff": 0.14741035856573703,
+    "nofire_f1_diff": 0.0821687473231707,
+    "macro_f1_diff": 0.0889622204524756,
+    "false_negatives_diff": 0,
+    "false_positives_diff": -37
+  },
+  "criteria_evaluation": {
+    "A_overall_accuracy_improved": true,
+    "B_fire_recall_improved": false,
+    "C_fire_f1_improved": true,
+    "D_false_negatives_decreased": false,
+    "E_false_positives_acceptable": true
+  }
+}

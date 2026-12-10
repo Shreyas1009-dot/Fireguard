@@ -1,0 +1,78 @@
+{
+  "source_dataset_directory": "C:\\projects\\fireguard\\data\\d_fire\\D-Fire",
+  "prepared_dataset_directory": "C:\\projects\\fireguard\\data\\d_fire\\prepared",
+  "dataset_config_yaml": "C:\\projects\\fireguard\\data\\d_fire\\prepared\\dfire_yolo.yaml",
+  "random_seed": 42,
+  "val_split_ratio": 0.2,
+  "status": "READY FOR DETECTOR TRAINING",
+  "original_counts": {
+    "train_images": 17221,
+    "test_images": 4306,
+    "total_images": 21527
+  },
+  "prepared_counts": {
+    "train_images": 13777,
+    "val_images": 3444,
+    "test_images": 4306,
+    "total_images": 21527
+  },
+  "annotation_reconciliation": {
+    "original_parsed_rows": 26557,
+    "originally_valid_annotations": 26531,
+    "repaired_annotations": 8,
+    "dropped_annotations": 18,
+    "final_prepared_annotations": 26539,
+    "dropped_reasons": {
+      "zero_dimension (w=0.0, h=0.0)": 16,
+      "zero_dimension (w=0.0, h=0.002777777777777778)": 1,
+      "zero_dimension (w=0.00078125, h=0.0)": 1
+    },
+    "audit_reconciliation": {
+      "audit_valid_boxes": 26531,
+      "repaired_boxes": 8,
+      "final_prepared_boxes": 26539,
+      "explanation": "Audit reported 26531 strictly valid boxes. Preparer clipped 8 minor float overflow boxes (w/h > 1.0) into valid range [0, 1]. Total prepared boxes = 26531 + 8 = 26539."
+    },
+    "test_set_reconciliation": {
+      "audit_test_valid_boxes": 5181,
+      "repaired_test_boxes": 8,
+      "dropped_test_boxes": 4,
+      "final_prepared_test_boxes": 5189,
+      "explanation": "5181 originally valid + 8 repaired float overflow boxes = 5189 final test boxes. Test image count remains 4306."
+    }
+  },
+  "split_distributions": {
+    "train": {
+      "images": 13777,
+      "labels": 13777,
+      "valid_boxes": 17105,
+      "fire_imgs": 6759,
+      "smoke_imgs": 3751,
+      "both_imgs": 2999,
+      "neg_imgs": 6266
+    },
+    "val": {
+      "images": 3444,
+      "labels": 3444,
+      "valid_boxes": 4245,
+      "fire_imgs": 1685,
+      "smoke_imgs": 956,
+      "both_imgs": 764,
+      "neg_imgs": 1567
+    },
+    "test": {
+      "images": 4306,
+      "labels": 4306,
+      "valid_boxes": 5189,
+      "fire_imgs": 2081,
+      "smoke_imgs": 1115,
+      "both_imgs": 895,
+      "neg_imgs": 2005
+    }
+  },
+  "data_leakage_check": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  }
+}
